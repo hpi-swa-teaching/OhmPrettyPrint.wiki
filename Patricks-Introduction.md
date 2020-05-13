@@ -14,11 +14,11 @@ Ohm baut keinen AbstractSyntaxTree auf sondern einen ConcreteSyntaxTree und dort
 In jeder OhmGrammer ist bereits eine Instanz drin und wir müssen die nicht extra instanziieren
     OhmExplicitSendsSmalltalk match: '2 + 3 * 5' startingFrom: #Expression
 
-###SemanticAction
+### SemanticAction
 es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst quasi "interpretieren"
     OhmSmalltalk semanticAction: OhmSmalltalkEvaluator new
 
-###Visitor
+### Visitor
 in Ohm sind bereits Visitor drin
     daher kann ich vom evaluator die Methode value: aufrufen und bekomme die Auswertung des cst
     evaluator value: cst
@@ -42,10 +42,10 @@ Beginn bei startingRule
 
 Für alle relevanten Regeln eine Methode angeben, wie dieser Knoten ausgewertet werden soll
 
-###Whitespaces
+### Whitespaces
 Ohm skipped Whitespaces
 lässt sich über Intervalle der Knoten aber zurückrechnen --> Leerzeilen, die mit Intent gesetzt wurden
 
-###verschiedene Grammatiken
+### verschiedene Grammatiken im Image
 OhmExplicitSendsSmalltalk langsamer als OhmSmalltalk, aber Message sends sind expliziter aufgeführt
 OhmExplicitSendsSmalltalk baut anderen Baum auf --> legen uns fest wenn wir
