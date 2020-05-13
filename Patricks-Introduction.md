@@ -1,13 +1,13 @@
-kleine Regelnamen: lexikalische Regel (die Grundbausteine)</br>
+kleine Regelnamen: lexikalische Regel (die Grundbausteine)
 grosse Regelnamen: syntaktische Regel (zerlegbare Knoten)
 
 ### Workspace:
-``` cst := OhmExplicitSendsSmalltalk match: '2 + 3' startingFrom: #Expression. ```</br>
-```evaluator := OhmExplicitSendsSmalltalk semanticAction: OhmPrint new.``` </br>
-```evaluator value: cst.```
+    cst := OhmExplicitSendsSmalltalk match: '2 + 3' startingFrom: #Expression.
+    evaluator := OhmExplicitSendsSmalltalk semanticAction: OhmPrint new.
+    evaluator value: cst.
 
 Klasse:
-OhmSemanticAction subclass: #OhmPrint
+`OhmSemanticAction subclass: #OhmPrint`
 
 ## Ohm
 Ohm baut keinen AbstractSyntaxTree auf sondern einen ConcreteSyntaxTree und dort steht expliziter drin, was der Code war
