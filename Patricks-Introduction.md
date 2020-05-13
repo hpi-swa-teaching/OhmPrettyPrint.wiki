@@ -58,4 +58,4 @@ lässt sich über Intervalle der Knoten aber zurückrechnen --> Leerzeilen, die 
 
 ### verschiedene Grammatiken im Image
 OhmExplicitSendsSmalltalk langsamer als OhmSmalltalk, aber Message sends sind expliziter aufgeführt<br/>
-OhmExplicitSendsSmalltalk baut anderen Baum auf --> legen uns fest wenn wir
+OhmExplicitSendsSmalltalk baut anderen Baum auf --> legen uns fest wenn wir diese Grammatik verwenden, wie wir OmegaPrint bauen
