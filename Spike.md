@@ -7,9 +7,10 @@ dürfen nicht zu tief gehen
 match  := (smalltalk match: '#(1+2)').
 matchState := match state bindingsStack`
 
-es reicht sogar: 'match cst'
-`smalltalk := OhmGrammar new: OhmSmalltalk serializedGrammar.
-smalltalk defaultStartRuleName: #Expression.
+es reicht sogar:
+`'match cst'
+smalltalk := OhmGrammar new: OhmSmalltalk serializedGrammar.
+smalltalk defaultStartRuleName: #Expression.`
 
-match := (smalltalk match: '5').
+`match := (smalltalk match: '5').
 tree := match cst`
