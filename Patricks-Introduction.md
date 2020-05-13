@@ -2,8 +2,8 @@ kleine Regelnamen: lexikalische Regel (die Grundbausteine)
 grosse Regelnamen: syntaktische Regel (zerlegbare Knoten)
 
 Workspace:
-'''cst := OhmExplicitSendsSmalltalk match: '2 + 3' startingFrom: #Expression.'''<\br>
-´´´evaluator := OhmExplicitSendsSmalltalk semanticAction: OhmPrint new.´´´ <\br>
+``` cst := OhmExplicitSendsSmalltalk match: '2 + 3' startingFrom: #Expression. ```</br>
+´´´evaluator := OhmExplicitSendsSmalltalk semanticAction: OhmPrint new.´´´ </br>
 'evaluator value: cst.'
 
 Klasse:
