@@ -1,30 +1,31 @@
-kleine Regelnamen: lexikalische Regel (die Grundbausteine)
+kleine Regelnamen: lexikalische Regel (die Grundbausteine)</br>
 grosse Regelnamen: syntaktische Regel (zerlegbare Knoten)
 
-Workspace:
+### Workspace:
 ``` cst := OhmExplicitSendsSmalltalk match: '2 + 3' startingFrom: #Expression. ```</br>
-´´´evaluator := OhmExplicitSendsSmalltalk semanticAction: OhmPrint new.´´´ </br>
-'evaluator value: cst.'
+```evaluator := OhmExplicitSendsSmalltalk semanticAction: OhmPrint new.``` </br>
+```evaluator value: cst.```
 
 Klasse:
 OhmSemanticAction subclass: #OhmPrint
 
+## Ohm
 Ohm baut keinen AbstractSyntaxTree auf sondern einen ConcreteSyntaxTree und dort steht expliziter drin, was der Code war
 
-In jeder OhmGrammer ist bereits eine Instanz drin und wir müssen die nicht extra instanziieren
-    OhmExplicitSendsSmalltalk match: '2 + 3 * 5' startingFrom: #Expression
+In jeder OhmGrammer ist bereits eine Instanz drin und wir müssen die nicht extra instanziieren </br>
+    ```OhmExplicitSendsSmalltalk match: '2 + 3 * 5' startingFrom: #Expression```
 
 ### SemanticAction
-es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst quasi "interpretieren"
-    OhmSmalltalk semanticAction: OhmSmalltalkEvaluator new
+es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst quasi "interpretieren"</br>
+    ```OhmSmalltalk semanticAction: OhmSmalltalkEvaluator new```
 
 ### Visitor
-in Ohm sind bereits Visitor drin
-    daher kann ich vom evaluator die Methode value: aufrufen und bekomme die Auswertung des cst
-    evaluator value: cst
-Beginn bei startingRule
-    StartingRule: aNode value: aChild
-        ^self value: aChild
+in Ohm sind bereits Visitor drin</br>
+    daher kann ich vom evaluator die Methode ```value:``` aufrufen und bekomme die Auswertung des cst</br>
+    ```evaluator value: cst``` </br>
+Beginn bei startingRule</br>
+    ```StartingRule: aNode value: aChild
+        ^self value: aChild```</br>
     AddExpPlus (Geschrieben wie Regel): aNode leftExp: leftChild with: x rightExp: rightChild
         | leftResult rightResult |
         leftResult := self value: leftChild.
