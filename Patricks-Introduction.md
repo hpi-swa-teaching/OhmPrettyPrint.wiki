@@ -1,10 +1,10 @@
 ## Ohm
 Ohm baut keinen AbstractSyntaxTree auf sondern einen ConcreteSyntaxTree und dort steht expliziter drin, was der Code war
 
-In jeder OhmGrammer ist bereits eine Instanz drin und wir müssen die nicht extra instanziieren
+In jeder OhmGrammer ist bereits eine Instanz drin und wir müssen die nicht extra instanziieren <br/>
     `OhmExplicitSendsSmalltalk match: '2 + 3 * 5' startingFrom: #Expression`
 
-kleine Regelnamen: lexikalische Regel (die Grundbausteine)
+kleine Regelnamen: lexikalische Regel (die Grundbausteine)<br/>
 grosse Regelnamen: syntaktische Regel (zerlegbare Knoten)
 
 ### Workspace:
@@ -17,15 +17,15 @@ Klasse:
 
 
 ### SemanticAction
-es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst quasi "interpretieren"
+es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst quasi "interpretieren"<br/>
     `OhmSmalltalk semanticAction: OhmSmalltalkEvaluator new`
 
 ### Visitor
-- in Ohm sind bereits Visitor drin
-- daher kann ich vom Evaluator die Methode `value:` aufrufen und bekomme die Auswertung des cst
--  `evaluator value: cst`
+- in Ohm sind bereits Visitor drin<br/>
+- daher kann ich vom Evaluator die Methode `value:` aufrufen und bekomme die Auswertung des cst<br/>
+          `evaluator value: cst`
 
-- Beginn bei startingRule
+- Beginn bei startingRule<br/>
     StartingRule: aNode value: aChild
         ^self value: aChild
     
@@ -35,7 +35,7 @@ es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst
         rightResult := self value: rightChild.
         ^ leftResult + rightResult
 
--zugehörige Regel in der Grammatik
+- zugehörige Regel in der Grammatik
     AddExp:
         leftChild '+' rightChild --plus
         | differentRule
@@ -49,9 +49,9 @@ es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst
 Für alle relevanten Regeln eine Methode angeben, wie dieser Knoten ausgewertet werden soll
 
 ### Whitespaces
-Ohm skipped Whitespaces
+Ohm skipped Whitespaces <br/>
 lässt sich über Intervalle der Knoten aber zurückrechnen --> Leerzeilen, die mit Intent gesetzt wurden
 
 ### verschiedene Grammatiken im Image
 OhmExplicitSendsSmalltalk langsamer als OhmSmalltalk, aber Message sends sind expliziter aufgeführt<br/>
-OhmExplicitSendsSmalltalk baut anderen Baum auf --> legen uns fest wenn wir<br/>
+OhmExplicitSendsSmalltalk baut anderen Baum auf --> legen uns fest wenn wir
