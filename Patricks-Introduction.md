@@ -21,11 +21,11 @@ es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst
     `OhmSmalltalk semanticAction: OhmSmalltalkEvaluator new`
 
 ### Visitor
-- in Ohm sind bereits Visitor drin<br/>
-- daher kann ich vom Evaluator die Methode `value:` aufrufen und bekomme die Auswertung des cst<br/>
+in Ohm sind bereits Visitor drin<br/>
+daher kann ich vom Evaluator die Methode `value:` aufrufen und bekomme die Auswertung des cst<br/>
           `evaluator value: cst`
 
-- Beginn bei startingRule<br/>
+Beginn bei startingRule<br/>
 
     StartingRule: aNode value: aChild
         ^self value: aChild
@@ -36,7 +36,7 @@ es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst
         rightResult := self value: rightChild.
         ^ leftResult + rightResult
 
-- zugehörige Regel in der Grammatik
+zugehörige Regel in der Grammatik
 
     AddExp:
         leftChild '+' rightChild --plus
@@ -45,8 +45,8 @@ es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst
     number: aNode with: aChild
         ^ aChild interval contents asNumber
 
-- das Intervall gibt an in welchem Interval die Kinder liegen
-- contents gibt uns den Inhalt dieses Intervalls
+das Intervall gibt an in welchem Interval die Kinder liegen
+contents gibt uns den Inhalt dieses Intervalls
 
 Für alle relevanten Regeln eine Methode angeben, wie dieser Knoten ausgewertet werden soll
 
