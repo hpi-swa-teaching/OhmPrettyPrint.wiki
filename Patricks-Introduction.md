@@ -1,5 +1,7 @@
-## Ohm
+# Ohm
 Ohm baut keinen AbstractSyntaxTree auf sondern einen ConcreteSyntaxTree und dort steht expliziter drin, was der Code war
+
+in Ohm gibt es eine explizit definierte Grammatik, auf welche dann der Code getestet wird
 
 In jeder OhmGrammer ist bereits eine Instanz drin und wir müssen die nicht extra instanziieren <br/>
     `OhmExplicitSendsSmalltalk match: '2 + 3 * 5' startingFrom: #Expression`
