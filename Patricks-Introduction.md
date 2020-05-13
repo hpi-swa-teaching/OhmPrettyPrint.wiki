@@ -1,3 +1,9 @@
+## Ohm
+Ohm baut keinen AbstractSyntaxTree auf sondern einen ConcreteSyntaxTree und dort steht expliziter drin, was der Code war
+
+In jeder OhmGrammer ist bereits eine Instanz drin und wir müssen die nicht extra instanziieren
+    `OhmExplicitSendsSmalltalk match: '2 + 3 * 5' startingFrom: #Expression`
+
 kleine Regelnamen: lexikalische Regel (die Grundbausteine)
 grosse Regelnamen: syntaktische Regel (zerlegbare Knoten)
 
@@ -9,37 +15,36 @@ grosse Regelnamen: syntaktische Regel (zerlegbare Knoten)
 Klasse:
 `OhmSemanticAction subclass: #OhmPrint`
 
-## Ohm
-Ohm baut keinen AbstractSyntaxTree auf sondern einen ConcreteSyntaxTree und dort steht expliziter drin, was der Code war
-
-In jeder OhmGrammer ist bereits eine Instanz drin und wir müssen die nicht extra instanziieren </br>
-    ```OhmExplicitSendsSmalltalk match: '2 + 3 * 5' startingFrom: #Expression```
 
 ### SemanticAction
-es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst quasi "interpretieren"</br>
-    ```OhmSmalltalk semanticAction: OhmSmalltalkEvaluator new```
+es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst quasi "interpretieren"
+    `OhmSmalltalk semanticAction: OhmSmalltalkEvaluator new`
 
 ### Visitor
-in Ohm sind bereits Visitor drin</br>
-    daher kann ich vom evaluator die Methode ```value:``` aufrufen und bekomme die Auswertung des cst</br>
-    ```evaluator value: cst``` </br>
-Beginn bei startingRule</br>
-    ```StartingRule: aNode value: aChild
-        ^self value: aChild```</br>
+- in Ohm sind bereits Visitor drin
+- daher kann ich vom Evaluator die Methode `value:` aufrufen und bekomme die Auswertung des cst
+-  `evaluator value: cst`
+
+- Beginn bei startingRule
+    StartingRule: aNode value: aChild
+        ^self value: aChild
+    
     AddExpPlus (Geschrieben wie Regel): aNode leftExp: leftChild with: x rightExp: rightChild
         | leftResult rightResult |
         leftResult := self value: leftChild.
         rightResult := self value: rightChild.
         ^ leftResult + rightResult
 
-        zugehörige Regel in der Grammatik
-        AddExp:
-            leftChild '+' rightChild --plus
-            | differentRule
+-zugehörige Regel in der Grammatik
+    AddExp:
+        leftChild '+' rightChild --plus
+        | differentRule
+
     number: aNode with: aChild
         ^ aChild interval contents asNumber
-    das Intervall gibt an in welchem Interval die Kinder liegen
-    contents gibt uns den Inhalt dieses Intervalls
+
+- das Intervall gibt an in welchem Interval die Kinder liegen
+- contents gibt uns den Inhalt dieses Intervalls
 
 Für alle relevanten Regeln eine Methode angeben, wie dieser Knoten ausgewertet werden soll
 
@@ -48,5 +53,5 @@ Ohm skipped Whitespaces
 lässt sich über Intervalle der Knoten aber zurückrechnen --> Leerzeilen, die mit Intent gesetzt wurden
 
 ### verschiedene Grammatiken im Image
-OhmExplicitSendsSmalltalk langsamer als OhmSmalltalk, aber Message sends sind expliziter aufgeführt
-OhmExplicitSendsSmalltalk baut anderen Baum auf --> legen uns fest wenn wir
+OhmExplicitSendsSmalltalk langsamer als OhmSmalltalk, aber Message sends sind expliziter aufgeführt<br/>
+OhmExplicitSendsSmalltalk baut anderen Baum auf --> legen uns fest wenn wir<br/>
