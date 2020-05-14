@@ -32,8 +32,8 @@ Beginn bei startingRule<br/>
     StartingRule: aNode value: aChild
         ^self value: aChild
     
-    AddExpPlus: aNode leftExp: leftChild with: x rightExp: rightChild<br/>
-    (Geschrieben wie Regel, restliche Parameter werden aufgefüllt)<br/>
+    AddExpPlus: aNode leftExp: leftChild with: x rightExp: rightChild
+    (Geschrieben wie Regel, restliche Parameter werden aufgefüllt)
         | leftResult rightResult |
         leftResult := self value: leftChild.
         rightResult := self value: rightChild.
