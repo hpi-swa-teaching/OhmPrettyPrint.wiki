@@ -42,3 +42,6 @@ Um sich diesen cst ausgeben zu lassen:
 			OPPrinter print: child withIndent: '  ' , aString
 		]
 	]
+
+Tests erben von Testcase
+SmalltalkCI hat eine Datei zur Konfiguration
