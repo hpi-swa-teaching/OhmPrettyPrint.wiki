@@ -1,9 +1,9 @@
 # Ohm
-Ohm baut keinen AbstractSyntaxTree auf sondern einen ConcreteSyntaxTree und dort steht expliziter drin, was der Code war
+Ohm baut keinen AbstractSyntaxTree auf sondern einen ConcreteSyntaxTree und dort steht expliziter drin, was der Code war.
 
-in Ohm gibt es eine explizit definierte Grammatik, auf welche dann der Code getestet wird
+In Ohm gibt es eine explizit definierte Grammatik, auf welche dann der Code getestet wird.
 
-In jeder OhmGrammer ist bereits eine Instanz drin und wir müssen die nicht extra instanziieren <br/>
+In jeder OhmGrammer ist bereits eine Instanz enthalten (Klassenseitig) und wir müssen die nicht extra instanziieren, sondern können diese gleich nutzen.<br/>
     `OhmExplicitSendsSmalltalk match: '2 + 3 * 5' startingFrom: #Expression`
 
 kleine Regelnamen: lexikalische Regel (die Grundbausteine)<br/>
@@ -14,7 +14,7 @@ grosse Regelnamen: syntaktische Regel (zerlegbare Knoten)
     evaluator := OhmExplicitSendsSmalltalk semanticAction: OhmPrint new.
     evaluator value: cst.
 
-Klasse:
+Um eine Klasse anzulegen:
 `OhmSemanticAction subclass: #OhmPrint`
 
 
@@ -23,7 +23,7 @@ es ist möglich SemanticActions bei der Grammar anzumelden, können dann den cst
     `OhmSmalltalk semanticAction: OhmSmalltalkEvaluator new`
 
 ### Visitor
-in Ohm sind bereits Visitor drin<br/>
+in Ohm sind bereits Visitor enthalten, allerdings "versteckt"<br/>
 daher kann ich vom Evaluator die Methode `value:` aufrufen und bekomme die Auswertung des cst<br/>
           `evaluator value: cst`
 
