@@ -43,5 +43,5 @@ Um sich diesen cst ausgeben zu lassen:
 		]
 	]
 
-Tests erben von Testcase
+Tests erben von Testcase<br/>
 SmalltalkCI hat eine Datei zur Konfiguration
