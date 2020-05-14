@@ -1,1 +1,1 @@
-Welcome to the OhmPrettyPrint wiki!
+Welcome to the OmegaPrint wiki!
