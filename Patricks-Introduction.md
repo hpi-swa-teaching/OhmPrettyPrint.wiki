@@ -54,7 +54,9 @@ Für alle relevanten Regeln eine Methode angeben, wie dieser Knoten ausgewertet 
 
 ### Whitespaces
 Ohm skipped Whitespaces <br/>
-lässt sich über Intervalle der Knoten aber zurückrechnen --> Leerzeilen, die mit Intent gesetzt wurden
+lässt sich über Intervalle der Knoten aber zurückrechnen --> Leerzeilen, die mit Intent gesetzt wurden<br/>
+Whitespaces werden gesehen und auch durch eine Regel ausgedrückt, dann aber verworfen<br/>
+können sich aber durch die Intervalle wahrscheinlich zurückrechnen lassen, die jede OhmNode hat
 
 ### verschiedene Grammatiken im Image
 OhmExplicitSendsSmalltalk langsamer als OhmSmalltalk, aber Message sends sind expliziter aufgeführt<br/>
