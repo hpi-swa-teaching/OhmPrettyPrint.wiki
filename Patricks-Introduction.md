@@ -29,14 +29,14 @@ daher kann ich vom Evaluator die Methode `value:` aufrufen und bekomme die Auswe
 
 Beginn bei startingRule<br/>
 
-    `StartingRule: aNode value: aChild`
-        `^self value: aChild`
+    StartingRule: aNode value: aChild
+        ^self value: aChild
     
-    `AddExpPlus (Geschrieben wie Regel): aNode leftExp: leftChild with: x rightExp: rightChild`
-        `| leftResult rightResult |`
-        `leftResult := self value: leftChild.`
-        `rightResult := self value: rightChild.`
-        `^ leftResult + rightResult`
+    AddExpPlus (Geschrieben wie Regel): aNode leftExp: leftChild with: x rightExp: rightChild
+        | leftResult rightResult |
+        leftResult := self value: leftChild.
+        rightResult := self value: rightChild.
+        ^ leftResult + rightResult
 
 zugehörige Regel in der Grammatik
 
