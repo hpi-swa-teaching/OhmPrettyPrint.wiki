@@ -30,7 +30,7 @@ daher kann ich vom Evaluator die Methode `value:` aufrufen und bekomme die Auswe
 Beginn bei startingRule<br/>
 
     StartingRule: aNode value: aChild
-        ^self value: aChild
+        ^ self value: aChild
     
     AddExpPlus: aNode leftExp: leftChild with: x rightExp: rightChild
     (Geschrieben wie Regel, restliche Parameter werden aufgefüllt)
