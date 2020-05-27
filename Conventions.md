@@ -1,3 +1,6 @@
+# Smalltalk
+## Testing
+
 # Git
 ## Branchname
 Branchnamen sollten dem folgenden Schema folgen: `<type>/<issue-number>-<short-description>`, z.B. `feature/03-blank-line-method-title`. Der `type` ist entweder `feature`, `refactoring` oder `bugfix`. Falls die Issuenummer kleiner `10` ist, wird eine `0` vorangestellt. Das Thema der geplanten Änderung sollte in wenig Worten (2 bis 4) zusammengefasst werden, wobei die Worte mit `-` getrennt werden und klein geschrieben werden.
@@ -27,9 +30,6 @@ Für weitere Informationen und Beispiele ist [dieser Blogpost](https://chris.bea
 - deutsch
 
 ## Beschreibung von Pull Requests
-- durch `closes #<issue>` auf das entsprechende Issue referenzieren
+- durch `closes #<issue>` das entsprechende Issue referenzieren
 - deutsch
 - falls nötig kurze Beschreibung, warum diese Änderung vollzogen werden sollte
-
-# Smalltalk
-## Testing
