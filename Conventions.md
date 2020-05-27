@@ -3,7 +3,7 @@
 Branchnamen sollten dem folgenden Schema folgen: `<type>/<issue-number>-<short-description>`, z.B. `feature/03-blank-line-method-title`. Der `type` ist entweder `feature`, `refactoring` oder `bugfix`. Falls die Issuenummer kleiner `10` ist, wird eine `0` vorangestellt. Das Thema der geplanten Änderung sollte in wenig Worten (2 bis 4) zusammengefasst werden, wobei die Worte mit `-` getrennt werden und klein geschrieben werden.
 
 ## Commit Message
-Eine Commit Message sollte niemals beschreiben, wie etwas implementiert wurde (`git diff` ist dafür völlig ausreichend), sondern sollte sich darauf fokussieren, was die Änderung ist und warum diese eingeführt wird. Eine Commit Message besteht aus zwei Teilen: Subject und Body
+Eine Commit Message sollte niemals beschreiben, wie etwas implementiert wurde (`git diff` ist dafür völlig ausreichend), sondern sollte sich darauf fokussieren, was die Änderung ist und warum diese eingeführt wird. Eine Commit Message besteht aus zwei Teilen: Subject und Body.
 
 ### Subject
 - das Subject sollte immer folgenden Satz vervollständigen ('Imperative Mood'): If applied, this commit will `subject`
