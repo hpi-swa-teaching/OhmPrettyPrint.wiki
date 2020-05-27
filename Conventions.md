@@ -7,6 +7,8 @@
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
 - `aNode` wird dabei durch den Typ des entsprechenden Knoten ersetzt
+- Singular: mit `a` / `an` prefixen, z.B. `aPragma`
+- Plural: den Prefix weglassen und kleinschreiben, z.B. `pragmas`
 
 ## Allgemeine Conventions
 - zwischen allen Token (Zeichen, Identifiern, ...) genau ein Leerzeichen
