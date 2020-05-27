@@ -6,7 +6,7 @@
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
-- 
+- `aNode` wird dabei durch den Typ des entsprechenden Knoten ersetzt
 
 ## Allgemeine Conventions
 - zwischen allen Token (Zeichen, Identifiern, ...) genau ein Leerzeichen
