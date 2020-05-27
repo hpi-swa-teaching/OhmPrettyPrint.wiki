@@ -4,6 +4,9 @@
 - Methodenkategorien richten sich nach dem Kriterium, dass getestet wird (z.B. `whitespace`, `comment` oder `indentation`)
 - der Methodenname beschreibt den Aufbau des Tests, da Knoten und Thema bereits in Klasse / Kategorie beschrieben sind (z.B. `testSingleStatement` oder `testMultipleVariables`)
 
+## Methoden für Ohm-Knoten
+- Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
+- 
 
 ## Allgemeine Conventions
 - zwischen allen Token (Zeichen, Identifiern, ...) genau ein Leerzeichen
