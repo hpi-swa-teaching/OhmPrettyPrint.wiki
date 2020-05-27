@@ -10,6 +10,7 @@
 - Singular: mit `a` / `an` prefixen, z.B. `aPragma`
 - Plural: den Prefix weglassen und kleinschreiben, z.B. `pragmas`
 - bei mehreren gleichartigen Knoten wird noch `other` vorangestellt, z.B. `otherPragmas` oder `anotherStatement`
+- bei Zeichen wie `#`, `(`, ... nehmen wir als Knotenbezeichnung `Literal` und demnach als Parametername `aLiteral` oder `literals`
 
 ## Allgemeine Conventions
 - zwischen allen Token (Zeichen, Identifiern, ...) genau ein Leerzeichen
