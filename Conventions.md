@@ -1,7 +1,25 @@
 # Smalltalk
 ## Testing
+- Testklassen werden nach dem Knoten benannt, den sie testen (z.B. `TestFinalStatement` oder `TestExecutableCode`), Ausnahmen sind möglich (z.B. `TestUI`)
+- Methodenkategorien richten sich nach dem Kriterium, dass getestet wird (z.B. `whitespace`, `comment` oder `indentation`)
+- der Methodenname beschreibt den Aufbau des Tests, da Knoten und Thema bereits in Klasse / Kategorie beschrieben sind (z.B. `testSingleStatement` oder `testMultipleVariables`)
+
+
+## Allgemeine Conventions
+- zwischen allen Token (Zeichen, Identifiern, ...) genau ein Leerzeichen
+- Tabs zur Einrückung verwenden
+- Leerzeile oder Methodenkommentar nach dem Methodenheader
+- der Name von allen Messages beginnt mit einem Kleinbuchstaben
+- Leerzeilen haben keine Whitespaces
+- kein Whitespace am Zeilen und Methodenende
+- alle Zeilen des Methodenbodies sind mindestens einen Tab eingerückt
 
 # Git
+Branches und Commits in Deutsch?
+
+## Allgemein
+- Branches, die in den `dev` gemerged wurden werden gelöscht (sonst viel Müll im Git Browser von Squeak)
+
 ## Branchname
 Branchnamen sollten dem folgenden Schema folgen: `<type>/<issue-number>-<short-description>`, z.B. `feature/03-blank-line-method-title`. Der `type` ist entweder `feature`, `refactoring` oder `bugfix`. Falls die Issuenummer kleiner `10` ist, wird eine `0` vorangestellt. Das Thema der geplanten Änderung sollte in wenig Worten (2 bis 4) zusammengefasst werden, wobei die Worte mit `-` getrennt werden und klein geschrieben werden.
 
