@@ -7,7 +7,7 @@
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
 - `<Node>` wird dabei durch den Typ des entsprechenden Knoten ersetzt
-- Singular: mit `a` / `an` prefixen, z.B. `aPragma`
+- Singular: mit `a` / `an` prefixen, z.B. `aMethodHeader`
 - Plural: den Prefix weglassen und kleinschreiben, z.B. `pragmas`
 - bei mehreren gleichartigen Knoten wird noch `other` vorangestellt, z.B. `otherPragmas` oder `anotherStatement`
 - bei Zeichen wie `#`, `(`, ... nehmen wir als Knotenbezeichnung `Literal` und demnach als Parametername `aLiteral` oder `literals`
