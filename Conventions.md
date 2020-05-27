@@ -23,13 +23,18 @@ Eine Commit Message sollte niemals beschreiben, wie etwas implementiert wurde (`
 Für weitere Informationen und Beispiele ist [dieser Blogpost](https://chris.beams.io/posts/git-commit/) empfehlenswert.
 
 # GitHub
-## Name von Pull Requests
-- startet mit Großbuchstaben
-- Beschreibung des Themas mit wenigen Worten (ähnlich zum Branchnamen, aber auch ein paar Worte mehr möglich)
+## Issues / PRs
+- Titel startet mit Großbuchstaben
+- Titel enthält Beschreibung des Themas mit wenigen Worten (ähnlich zum Branchnamen, aber auch ein paar Worte mehr möglich)
 - Label für `user story` / `bug` / `refactoring` hinzufügen
 - deutsch
 
-## Beschreibung von Pull Requests
+## Body von PRs
 - durch `closes #<issue>` das entsprechende Issue referenzieren
 - deutsch
 - falls nötig kurze Beschreibung, warum diese Änderung vollzogen werden sollte
+
+## Body von Issues
+- `user story`: Inhalt der entsprechenden Karte aus dem User-Story-Board
+- `bug`: kurze Beschreibung des Bugs
+- `refactoring`: kurze Beschreibung, welcher Code überarbeitet werden soll und warum dies erforderlich ist
