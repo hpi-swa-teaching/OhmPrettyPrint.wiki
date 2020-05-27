@@ -21,8 +21,15 @@ Für weitere Informationen und Beispiele ist [dieser Blogpost](https://chris.bea
 
 # GitHub
 ## Name von Pull Requests
+- startet mit Großbuchstaben
+- Beschreibung des Themas mit wenigen Worten (ähnlich zum Branchnamen, aber auch ein paar Worte mehr möglich)
+- Label für `user story` / `bug` / `refactoring` hinzufügen
+- deutsch
 
 ## Beschreibung von Pull Requests
+- durch `closes #<issue>` auf das entsprechende Issue referenzieren
+- deutsch
+- falls nötig kurze Beschreibung, warum diese Änderung vollzogen werden sollte
 
 # Smalltalk
 ## Testing
