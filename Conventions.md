@@ -27,12 +27,11 @@ Für weitere Informationen und Beispiele ist [dieser Blogpost](https://chris.bea
 - Titel startet mit Großbuchstaben
 - Titel enthält Beschreibung des Themas mit wenigen Worten (ähnlich zum Branchnamen, aber auch ein paar Worte mehr möglich)
 - Label für `user story` / `bug` / `refactoring` hinzufügen
-- deutsch
+- sowohl Titel als auch Body in Deutsch
 
 ## Body von PRs
 - durch `closes #<issue>` das entsprechende Issue referenzieren
-- deutsch
-- falls nötig kurze Beschreibung, warum diese Änderung vollzogen werden sollte
+- falls nötig kurze Beschreibung, warum diese Änderung vollzogen werden sollte (der Verweis auf das Issue sollte in den meisten Fällen reichen)
 
 ## Body von Issues
 - `user story`: Inhalt der entsprechenden Karte aus dem User-Story-Board
