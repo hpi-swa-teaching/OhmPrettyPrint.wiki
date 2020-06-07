@@ -1,8 +1,9 @@
 # Smalltalk
 ## Testing
 - Testklassen werden nach dem Knoten benannt, den sie testen (z.B. `TestFinalStatement` oder `TestExecutableCode`), Ausnahmen sind möglich (z.B. `TestUI`)
-- Methodenkategorien richten sich nach dem Kriterium, dass getestet wird (z.B. `whitespace`, `comment` oder `indentation`)
+- Methodenkategorien richten sich nach den Unterregeln der Knoten (z.B. in der Klasse `Expression`, dort die Kategorien (`base`, `operandCascade`)
 - der Methodenname beschreibt den Aufbau des Tests, da Knoten und Thema bereits in Klasse / Kategorie beschrieben sind (z.B. `testSingleStatement` oder `testMultipleVariables`)
+- 
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
