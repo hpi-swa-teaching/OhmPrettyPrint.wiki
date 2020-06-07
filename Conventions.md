@@ -7,7 +7,7 @@
 - nur um einen Tab einrücken
     ```result := OPPrinter
         evaluate: '@ 2'
-        startingFrom: #BinaryMessage```
+        startingFrom: #BinaryMessage
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
