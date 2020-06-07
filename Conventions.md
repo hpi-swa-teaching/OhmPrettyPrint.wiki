@@ -11,6 +11,7 @@
         startingFrom: #BinaryMessage
 ```
 - wir nutzen "with" für optionale Kindknoten und "and" für alle anderen Kindknoten im Methodennamen für den Test
+- wenn mehrere Dinge drin sind dann ist der Name: `withMultiple...`
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
