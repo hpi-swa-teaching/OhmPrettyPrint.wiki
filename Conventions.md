@@ -10,7 +10,7 @@
         evaluate: '@ 2'
         startingFrom: #BinaryMessage
 ```
-- 
+- wir nutzen "with" für optionale Kindknoten und "and" für alle anderen Kindknoten im Methodennamen für den Test
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
