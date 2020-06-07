@@ -5,9 +5,11 @@
 - der Methodenname beschreibt was wir testen wollen
 - der Methodenname ergibt sich durch die Namen der Kinderknoten des aktuell betrachteten Knoten (z.B. Kinder von `BinaryMessage` sind -Selector und -Argument daher heißt der Test `testSelectorAndArgument`)
 - nur um einen Tab einrücken
+```
     result := OPPrinter
         evaluate: '@ 2'
         startingFrom: #BinaryMessage
+```
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
