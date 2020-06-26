@@ -3,14 +3,14 @@
 - Testklassen werden nach dem Knoten benannt, den sie testen (z.B. `TestFinalStatement` oder `TestExecutableCode`), Ausnahmen sind möglich (z.B. `TestUI`)
 - Methodenkategorien richten sich nach den Unterregeln der Knoten (z.B. in der Klasse `Expression`, dort die Kategorien `base`, `operandCascade`, ...)
 - der Methodenname beschreibt was wir testen wollen
-- der Methodenname ergibt sich durch die Namen der Kinderknoten des aktuell betrachteten Knoten (z.B. Kinder von `BinaryMessage` sind -Selector und -Argument daher heißt der Test `testSelectorAndArgument`)
+- der Methodenname ergibt sich durch die Namen der Kinderknoten des aktuell betrachteten Knoten (z.B. Kinder von `BinaryMessage` sind -Selector und -Argument daher heißt der Test `testWithSelectorWithArgument`)
 - nur um einen Tab einrücken, auch wenn die Rückgabe an eine lokal zugewiesene Variable geht
 ```
     result := OPPrinter
         evaluate: '@ 2'
         startingFrom: #BinaryMessage
 ```
-- wir nutzen "with" für optionale Kindknoten und "and" für alle anderen Kindknoten im Methodennamen für den Test
+- wir nutzen "with" für Kindknoten, die wir testen und "without" für alle Kindknoten, die optional sind und im Tests nicht abgedeckt werden
 - wenn mehrere Dinge drin sind dann ist der Name: `withMultiple...`
 
 ## Methoden für Ohm-Knoten
