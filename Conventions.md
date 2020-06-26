@@ -12,6 +12,7 @@
 ```
 - wir nutzen "with" für Kindknoten, die wir testen und "without" für alle Kindknoten, die optional sind und im Tests nicht abgedeckt werden
 - wenn mehrere Dinge drin sind dann ist der Name: `withMultiple...`
+- in unseren TestCases setzten wir keine Leerzeichen wenn möglich und setzten Punkte am Ende der Statements
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
