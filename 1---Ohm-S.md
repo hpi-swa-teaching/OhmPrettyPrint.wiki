@@ -17,7 +17,7 @@ Um so einen _CST_ traversieren zu können, kann man sich einen _evaluator_ erste
 ```smalltalk
 code := 'methodheader statement1. statement2.'
 matchResult := OhmExplicitSendsSmalltalk match: code startingFrom: #MethodDeclaration.
-evaluator:= OhmExplicitSendsSmalltalk synthesizedAttribute: OPPrinter new.
+evaluator := OhmExplicitSendsSmalltalk synthesizedAttribute: OPPrinter new.
 evaluator value: matchResult
 ```
 Hier erstellen wir also einen neuen _evaluator_. Da `OPPrinter` vom `OhmSourceRewriter` erbt, wird `OhmSynthesizedAttribute >> value:` und von dort dann `OhmAttributes >> value:` ausgewertet. Diese Methoden sind interessant, da sie zeigen, wie der Baum mittels Metaprogramming traversiert wird. Es wird also geschaut, ob es eine Methode gibt, welche den gleichen Namen, wie die Regel hat und die richtige Anzahl an Parametern.
