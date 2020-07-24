@@ -7,7 +7,7 @@ matchResult := OhmExplicitSendsSmalltalk match: code startingFrom: #MethodDeclar
 ```
 Jetzt kann man das `matchResult`inspizieren. Mit `matchResult cst` bekommt man den _Concrete Syntax Tree_. Jetzt sieht man den Syntaxbaum, der aufgebaut wurde.
 
-![Picture of Syntax tree](files/syntaxTree.png "concrete syntax tree")
+![Picture of Syntax tree](files/syntaxTree.png "concrete syntax tree" =100x)
 
 So kann man hier bereits sehen, dass die Einstiegsregel _MethodDeclaration_ aus _MethodHeader_, _Pragmas_ und _ExecutableCode_ besteht. Dies kann man auch in der Grammatik einsehen.
 
