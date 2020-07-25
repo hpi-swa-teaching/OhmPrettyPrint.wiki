@@ -32,6 +32,6 @@ Dazu schauen wir uns einmal die Regel _UnaryMessageSend_ an.
 <img src="files/grammarUnaryMessageSend.png" alt="UnaryMessageSend Rule" width="200"/>
 
 - `|` bedeutet "Oder". Ein _UnaryMessageSend_ besteht also aus einem _UnaryMessageReceiver_ und einer _UnaryMessage_ oder aus einem _Operand_.
-- Weiterhin sind diese beiden Fälle benannt: Es gibt also den Fall: *UnaryMessageSend_message* und den Fall UnaryMessageSend_base*
+- Weiterhin sind diese beiden Fälle benannt: Es gibt also den Fall: *UnaryMessageSend_message* und den Fall *UnaryMessageSend_base*
 
 - Weitere wichtige Sonderzeichen sind `~`für "nicht", `?` für optional, `+` für mindestens einmal und `*` für 0 bis beliebig of vorhanden.
