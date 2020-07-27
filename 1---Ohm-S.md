@@ -8,7 +8,7 @@ Ein guter Einstieg ist, sich zunächst einmal anzuschauen, wie ein Parsingergebn
 code := 'methodheader statement1. statement2.'
 matchResult := OhmExplicitSendsSmalltalk match: code startingFrom: #MethodDeclaration.
 ```
-Jetzt kann man das `matchResult` inspizieren. Mit `matchResult cst` bekommt man den _Concrete Syntax Tree_. So sieht dieser im Anfang dann beispielsweise aus:
+Jetzt kann man das `matchResult` inspizieren. Mit `matchResult cst` bekommt man den _Concrete Syntax Tree (CST)_. So sieht dieser im Anfang dann beispielsweise aus:
 
 <img src="files/syntaxTree.png" alt="concrete syntax tree" width="300"/>
 
