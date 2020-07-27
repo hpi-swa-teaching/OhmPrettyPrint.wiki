@@ -28,7 +28,7 @@ Um einen besseren Eindruck für die Grammatik zu bekommen, schauen wir uns einma
 
 Die bisher betrachteten Regeln sind großgeschrieben, aber weiter unten in der Grammatik findet man auch kleingeschriebene Regeln. Großgeschriebene Regeln sind Syntaktische Regeln, sie lassen sich also in kleinere Bestandteile zerlegen. Währenddessen sind kleingeschriebene Regeln lexikalische Regeln und bilden damit die Grundbausteine der Grammatik.
 
-Eine besondere Regel ist die _spaces_-Regel: Dabei wird die _spaces_-Regel der Übergrammatik mit dem `+=` um _comment_ erweitert. Überall wo in der Grammatik also ein Leerzeichen vorkommt, kann auch ein Kommentar vorkommen. Beim Parsen allerdings werden die Leerzeichen allerdings übersprungen und tauchen nicht mit im _CST_ auf. Über die _OhmIntervalle_ und die Methode `OhmNode >> skippedSpacesString` lassen sich einige wiederherstellen.
+Eine besondere Regel ist die _spaces_-Regel: Dabei wird die _spaces_-Regel der Übergrammatik mit dem `+=` um _comment_ erweitert. Überall wo in der Grammatik also ein Leerzeichen vorkommt, kann auch ein Kommentar vorkommen. Beim Parsen werden die Leerzeichen allerdings übersprungen und tauchen nicht mit im _CST_ auf. Über die _OhmIntervalle_ und die Methode `OhmNode >> skippedSpacesString` lassen sich einige wiederherstellen.
 
 ### Auswertung eines Parsing-Ergebnisses
 Um so einen _CST_ traversieren zu können, kann man sich einen _evaluator_ erstellen.
