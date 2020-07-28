@@ -27,10 +27,22 @@ Nicht für jede Regel in der Grammatik haben wir so eine zugehörige Methode imp
 
 Dennoch kann es passieren, dass durch die am Ende aufgerufene Methode _withBlanksTrimmed_ gegebenenfalls bereits gesetzte Leerzeichen wieder entfernt werden und wenn dies nicht gerufen wird zu viele gesetzt werden.
 
+Wir haben immer wieder überlegt, uns selbst eine _defaultExpression:_ zu schreiben, sind aber bisher nicht dazu gekommen.
+
+### Der OhmSmalltalkSourceRewriter
+Vielleicht habt ihr ihn ja bereits gefunden: den _OhmSmalltalkSourceRewriter_. Er liegt im Paket _OhmSemantics_ und vom Namen her klingt das erstmal sehr hilfreich und vielversprechend. Dennoch haben wir dann im Laufe der Zeit festgestellt, dass wir alle Methoden, die dieser Rewriter hat, selbst anders implementiert haben und daher erbt _OPPrinter_ vom _OhmSourceRewriter_.
+
+Um Leerzeichen und Kommentare haben wir zwischenzeitlich auch überlegt, ob da die _defaultExpression:_ des _OhmConservativeSourceRewriter_ s weniger viel kaputt macht, aber das hatte nicht geholfen.
+
+### Kommentare und Leerzeichen
+Wie bereits kurz erwähnt, tauchen keine Leerzeichen und Kommentare im _CST_ auf. Wenn man allerdings eine Methode nur formatieren möchte, ohne sie zu sehr zu verändern, ist das offensichtlich ein Problem. Es gibt zu jedem Knoten das Intervall und man hat weiterhin Zugriff auf den Eingangsstream, sodass man theoretisch bereits darüber Kommentare zurückrechnen könnte. Dies ist jedoch nicht so einfach wie gedacht. Eine [Diskussion](https://github.com/hpi-swa/Ohm-S/issues/47) zu der Entwicklung findet ihr in den Issues von Ohm/S.
+
+Mit der Methode `OhmNode >> skippedSpacesNodes` kann man sich _OhmNodes_ zurückgeben lassen, welche dann wieder mit _value:_ traversiert werden können. Diese _OhmNodes_ enhalten somit alle spaces und comments, welche vor diesem Knoten liegen, auf welchem wir die Methode aufrufen.
+
+Um dies bei jedem Knoten machen zu können, haben wir eine eigene _value:_-Methode implementiert.
+
 
 Ideen:
-- Visitor und wie sieht eine Methode aus mit zugehöriger Regel
 - kurz was zu spaces schreiben
-- warum nehmen wir nicht mehr den OhmSmalltalkSourceRewriter
 
 Außerdem noch kurz einführen wie wir Tests schreiben um dann auf die Conventions verweisen zu können
