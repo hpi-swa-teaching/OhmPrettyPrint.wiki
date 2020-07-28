@@ -5,12 +5,10 @@ Hier findet ihr sowohl eine kleine Einführung zu unserem Projekt, als auch von 
 ### Die Einführung:
 - [1 Ohm S](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/1---Ohm-S)
 - [2 OmegaPrint](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/2---OmegaPrint)
+- [3 Tests](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/3---Tests)
 
 ### Unsere eigenen Mitschriften:
-zum Spike und unserem ersten Kontakt mit Ohm/S:
 - [Spike](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Spike)
 - [Patricks Einführung](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Patricks-Einf%C3%BChrung)
-unsere Präsentation:
 - [Präsentation](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Pr%C3%A4sentation)
-unsere Coding Conventions
-- [Konventionen](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Conventions)
+- [Coding Conventions](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Conventions)
