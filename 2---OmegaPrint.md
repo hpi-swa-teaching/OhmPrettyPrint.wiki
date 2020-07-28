@@ -14,13 +14,12 @@ NestedExpression =
     "(" Statement ")"
 ```
 Dabei sehen wir, dass diese Regel drei Bestandteile hat. Eine _NestedExpression_ besteht also aus eine öffnenden Klammer, einem Statement und einer schließenden Klammer. Wir möchten jetzt definieren, dass nach einer öffnenden und vor einer schließenden Klammer kein Leerzeichen sein soll. Daher schreiben wir eine Methode, welche genau den Namen "NestedExpression" hat und außer sich selbst noch 3 Argumente nimmt.
-**sollen wir lieber sowas wie MethodDeclaration und dann die Methode des OhmSmalltalkSourceRewriters nehmen, weil diese sich gut liest?**
 ```smalltalk
 OPPrinter >> NestedExpression: aNode with: aLiteral and: aStatement and: anotherLiteral
 
     ^ '(' , (self value: aStatement) , ')'
 ```
-So geben wir jetzt also explizit an, dass es keine Leerzeichen geben soll. Dann werten wir das _Statement_ zwischen den Klammern rekursiv mittels _value:_ aus.
+_aLiteral_ und _anotherLiteral_ sollten hier also auch bereits die Klammern enthalten, während wir in _aStatement_ das Statement zwischen den Klammern übergeben bekommen. Da wir allerdings wissen, dass eine _NestedExpression_ Klammern hat, können wir diese auch explizit setzen. So geben wir jetzt also explizit an, dass es keine Leerzeichen geben soll. Dann werten wir das _Statement_ zwischen den Klammern rekursiv mittels _value:_ aus.
 
 ### defaultExpression:
 Nicht für jede Regel in der Grammatik haben wir so eine zugehörige Methode implementiert. Damit diese dennoch ausgewertet werden können, gibt es allerdings die _defaultExpression:_. Von dieser gibt es verschiedene Versionen wie beispielsweise `OhmSourceRewriter >> defaultExpression:` oder `OhmConservativeSourceRewriter >> defaultExpression:`. Diese ist sehr nützlich, da man so nicht gezwungen ist jede Regel von Anfang an zu implementieren oder auch einfache Auswertungen übernimmt, die nicht speziell formatiert werden müssen.
