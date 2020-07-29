@@ -1,6 +1,8 @@
 # Smalltalk
 ## Testing
 - Testklassen werden nach dem Knoten benannt, den sie testen (z.B. `TestFinalStatement` oder `TestExecutableCode`), Ausnahmen sind möglich (z.B. `TestUI`)
+- Testklassen erben von `OPTestEvaluator`
+- in `startSymbol` steht der Knoten von dem aus die Tests dieser Klasse starten (Klassenname)
 - Methodenkategorien richten sich nach den Unterregeln der Knoten (z.B. in der Klasse `Expression`, dort die Kategorien `base`, `operandCascade`, ...)
 - der Methodenname beschreibt was wir testen wollen
 - der Methodenname ergibt sich durch die Namen der Kinderknoten des aktuell betrachteten Knoten (z.B. Kinder von `BinaryMessage` sind -Selector und -Argument daher heißt der Test `testWithSelectorWithArgument`)
@@ -30,4 +32,5 @@
 - Leerzeilen haben keine Whitespaces
 - kein Whitespace am Zeilen und Methodenende
 - alle Zeilen des Methodenbodies sind mindestens einen Tab eingerückt
+- Formatierung von OmegaPrint verwenden
 
