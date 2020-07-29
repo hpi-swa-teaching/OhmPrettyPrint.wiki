@@ -21,10 +21,9 @@ Wir benutzen die Grammatik `OhmExplicitSendsSmalltalk`. Einen kleinen Einblick d
 Um einen besseren Eindruck für die Grammatik zu bekommen, schauen wir uns einmal die Regel _UnaryMessageSend_ an.
 ```smalltalk
 UnaryMessageSend = 
-UnaryMessageReceiver UnaryMessage -- message
-| Operand -- base
+    UnaryMessageReceiver UnaryMessage -- message
+    | Operand -- base
 ```
-<img src="files/grammarUnaryMessageSend.png" alt="UnaryMessageSend Rule" width="200"/>
 
 - `|` bedeutet "Oder". Ein _UnaryMessageSend_ besteht also aus einem _UnaryMessageReceiver_ und einer _UnaryMessage_ oder aus einem _Operand_.
 - Weiterhin sind diese beiden Fälle benannt: Es gibt also den Fall *UnaryMessageSend_message* und den Fall *UnaryMessageSend_base*.
