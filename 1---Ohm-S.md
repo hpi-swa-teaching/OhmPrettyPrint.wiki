@@ -19,6 +19,11 @@ Die genutzte Grammatik `OhmExplicitSendsSmalltalk` liegt in dem Paket _Ohm-Gramm
 ### Grammatik
 Wir benutzen die Grammatik `OhmExplicitSendsSmalltalk`. Einen kleinen Einblick darin habt ihr bereits weiter oben bekommen. Diese Grammatik findet ihr im Paket _Ohm-Grammars_. Klassenseitig gibt es dann die Methode `OhmExplicitSendsSmalltalk >> serializedGrammar`.
 Um einen besseren Eindruck für die Grammatik zu bekommen, schauen wir uns einmal die Regel _UnaryMessageSend_ an.
+```smalltalk
+UnaryMessageSend = 
+UnaryMessageReceiver UnaryMessage -- message
+| Operand -- base
+```
 <img src="files/grammarUnaryMessageSend.png" alt="UnaryMessageSend Rule" width="200"/>
 
 - `|` bedeutet "Oder". Ein _UnaryMessageSend_ besteht also aus einem _UnaryMessageReceiver_ und einer _UnaryMessage_ oder aus einem _Operand_.
