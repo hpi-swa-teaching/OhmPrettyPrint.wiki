@@ -15,7 +15,7 @@ NestedExpression =
 ```
 Dabei sehen wir, dass diese Regel drei Bestandteile hat. Eine _NestedExpression_ besteht also aus eine öffnenden Klammer, einem Statement und einer schließenden Klammer. Wir möchten jetzt definieren, dass nach einer öffnenden und vor einer schließenden Klammer kein Leerzeichen sein soll. Daher schreiben wir eine Methode, welche genau den Namen "NestedExpression" hat und außer sich selbst noch 3 Argumente nimmt.
 ```smalltalk
-OPPrinter >> NestedExpression: aNode with: aLiteral and: aStatement and: anotherLiteral
+OPPrinter >> NestedExpression: aNode with: aTerminal and: aStatement and: anotherTerminal
 
     ^ '(' , (self value: aStatement) , ')'
 ```
