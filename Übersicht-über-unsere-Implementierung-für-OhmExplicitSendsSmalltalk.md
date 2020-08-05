@@ -53,7 +53,7 @@
 `Statements` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `UnaryMessage` | :x: | :heavy_check_mark: | ja | Tests, weil das mal falsch geparsed wurde
 `UnaryMessageReceiver` | :x: | :x: | ja | `oder` mit einelementigen Optionen
-`UnaryMessageSelector` | :x: | :x: | ja |
+`UnaryMessageSelector` | :x: | :x: | ja | einelementig
 `UnaryMessageSend_base` | :x: | :heavy_check_mark: | ja |
 `UnaryMessageSend_message` | :x: | :heavy_check_mark: | ja |
 `UnaryMethodHeader` | :x: | :heavy_check_mark: | ja | Tests, weil das mal falsch geparsed wurde
