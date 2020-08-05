@@ -1,4 +1,4 @@
-##### TdL: Trennung der Kinder per Leerzeichen
+##### TdL: Trennung der Kinder durch Leerzeichen
 
 # Syntaktische Regeln
 
