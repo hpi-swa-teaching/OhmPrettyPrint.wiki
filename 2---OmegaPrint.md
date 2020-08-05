@@ -25,7 +25,7 @@ _aTerminal_ und _anotherTerminal_ sollten hier also auch bereits die Klammern en
 Wenn in der Methode `OhmAttributes >> value:` keine Methode mit passender Signatur gefunden wird, wird eine von 3 speziellen Regeln aufgerufen. Dies passiert in der Methode `OhmAttributes >> tryToUseSpecialAttributesFor:asMessage:on:`. Die entsprechenden Methoden werden in den folgenden drei Abschnitten erklärt und auch in dieser Reihenfolge überprüft. Falls keine dieser Methoden gültig ist, wird ein Fehler geworfen.
 
 #### terminalExpression
-_terminalExpression_ sind Knoten, die genau ein Zeichen enthalten. Hier nutzen wir wieder die Implementierung von _OhmSourceRewriter_, die einfach dieses Zeichen zurueckgibt.
+_terminalExpression_ sind Knoten, die genau ein Zeichen enthalten. Hier nutzen wir wieder die Implementierung von _OhmSourceRewriter_, die einfach dieses Zeichen zurückgibt.
 
 #### listExpression
 _listExpression_ sind Knoten im CST mit denen Wiederholungen (`*` und `+`) abgebildet werden können. Sie enthalten immer eine Liste von gleichartigen Knoten. Wir nutzen die _listExpression_ von _OhmSourceRewriter_, welche alle Listen abdeckt, deren Kinder direkt aneinander gehängt werden (Elternknoten ist lexikalischer Knoten) oder durch Leerzeichen abgetrennt werden (Elternknoten ist syntaktischer Knoten).
