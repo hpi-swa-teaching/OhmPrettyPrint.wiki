@@ -2,7 +2,7 @@
 
 Wir haben derzeit eine Test Coverage von 100%.
 
-Um in unsere Tests einzusteigen, ist es am Besten in der Klasse _OPTestEvaluator_ zu beginnen. In der Methode `OPTestEvaluator >> prettify:shouldEqual:` könnt ihr sehen, wie wir das vom _OPPrinter_ gegebene Interface nutzen, um den Eingabestring zu formatieren und dies dann gehen das Ergebnis, welches wir erwarten testen.
+Um in unsere Tests einzusteigen, ist es am Besten in der Klasse _OPTestEvaluator_ zu beginnen. In der Methode `OPTestEvaluator >> prettify:shouldEqual:` könnt ihr sehen, wie wir das vom _OPPrinter_ gegebene Interface nutzen, um den Eingabestring zu formatieren und dies dann gegen das Ergebnis, welches wir erwarten, testen.
 
 Dabei haben wir für jeden unserer implementierten Knoten bzw. für jeden getesteten Knoten eine eigene Klasse angelegt, welche eine Subklasse vom _OPTestEvaluator_ ist. Dabei steht in der Methode _startSymbol_ die jeweilige Regel als Symbol, bei welcher wir für diese Klasse beginnen zu parsen.
 
