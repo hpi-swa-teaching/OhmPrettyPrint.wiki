@@ -37,7 +37,7 @@ Eine besondere Regel ist die _spaces_-Regel: Dabei wird die _spaces_-Regel der √
 ### Auswertung eines Parsing-Ergebnisses
 Um so einen _CST_ traversieren zu k√∂nnen, kann man sich einen _evaluator_ erstellen.
 ```smalltalk
-code := 'methodheader statement1. statement2.'
+code := 'methodheader statement1. statement2.'.
 matchResult := OhmExplicitSendsSmalltalk match: code startingFrom: #MethodDeclaration.
 cst := matchResult cst.
 evaluator := OhmExplicitSendsSmalltalk synthesizedAttribute: OPPrinter new.
