@@ -22,14 +22,16 @@ OPPrinter >> NestedExpression: aNode with: aTerminal and: aStatement and: anothe
 _aTerminal_ und _anotherTerminal_ sollten hier also auch bereits die Klammern enthalten, während wir in _aStatement_ das Statement zwischen den Klammern übergeben bekommen. Da wir allerdings wissen, dass eine _NestedExpression_ Klammern hat, können wir diese auch explizit setzen. So geben wir jetzt also explizit an, dass es keine Leerzeichen geben soll. Dann werten wir das _Statement_ zwischen den Klammern rekursiv mittels _value:_ aus.
 
 ### spezielle Regeln:
-#### defaultExpression
-Nicht für jede Regel in der Grammatik haben wir so eine zugehörige Methode implementiert. Damit diese dennoch ausgewertet werden können, gibt es allerdings die _defaultExpression:_. Von dieser gibt es verschiedene Versionen wie beispielsweise `OhmSourceRewriter >> defaultExpression:` oder `OhmConservativeSourceRewriter >> defaultExpression:`. Diese ist sehr nützlich, da man so nicht gezwungen ist jede Regel von Anfang an zu implementieren oder auch einfache Auswertungen übernimmt, die nicht speziell formatiert werden müssen. Wir haben uns mittlerweile eine eigene _defaultExpression_ geschrieben, mit der wir praktisch alle lexikalischen Regeln und die syntaktischen Regeln, deren Kinder durch Leerzeichen voneinander getrennt sein sollen, formatieren können.
+Wenn in der Methode `OhmAttributes >> value:` keine Methode mit passender Signatur gefunden wird, wird eine von 3 speziellen Regeln aufgerufen. Dies passiert in der Methode `OhmAttributes >> tryToUseSpecialAttributesFor:asMessage:on:`.
+
+#### terminalExpression
+_terminalExpression_ sind Knoten, die genau ein Zeichen enthalten. Hier nutzen wir wieder die Implementierung von _OhmSourceRewriter_, die einfach dieses Zeichen zurueckgibt. Die entsprechenden Methoden werden in den folgenden drei Abschnitten erklärt und auch in dieser Reihenfolge überprüft. Falls keine dieser Methoden gültig ist, wird ein Fehler geworfen.
 
 #### listExpression
 _listExpression_ sind Knoten im CST mit denen Wiederholungen (`*` und `+`) abgebildet werden können. Sie enthalten immer eine Liste von gleichartigen Knoten. Wir nutzen die _listExpression_ von _OhmSourceRewriter_, welche alle Listen abdeckt, deren Kinder direkt aneinander gehängt werden (Elternknoten ist lexikalischer Knoten) oder durch Leerzeichen abgetrennt werden (Elternknoten ist syntaktischer Knoten).
 
-#### terminalExpression
-_terminalExpression_ sind Knoten, die genau ein Zeichen enthalten. Hier nutzen wir wieder die Implementierung von _OhmSourceRewriter_, die einfach dieses Zeichen zurueckgibt.
+#### defaultExpression
+Nicht für jede Regel in der Grammatik haben wir so eine zugehörige Methode implementiert. Damit diese dennoch ausgewertet werden können, gibt es allerdings die _defaultExpression:_. Von dieser gibt es verschiedene Versionen wie beispielsweise `OhmSourceRewriter >> defaultExpression:` oder `OhmConservativeSourceRewriter >> defaultExpression:`. Diese ist sehr nützlich, da man so nicht gezwungen ist jede Regel von Anfang an zu implementieren oder auch einfache Auswertungen übernimmt, die nicht speziell formatiert werden müssen. Wir haben uns mittlerweile eine eigene _defaultExpression_ geschrieben, mit der wir praktisch alle lexikalischen Regeln und die syntaktischen Regeln, deren Kinder durch Leerzeichen voneinander getrennt sein sollen, formatieren können.
 
 ### Der OhmSmalltalkSourceRewriter
 Vielleicht habt ihr ihn ja bereits gefunden: den _OhmSmalltalkSourceRewriter_. Er liegt im Paket _OhmSemantics_ und vom Namen her klingt das erstmal sehr hilfreich und vielversprechend. Dennoch haben wir dann im Laufe der Zeit festgestellt, dass wir alle Methoden, die dieser Rewriter hat, selbst anders implementiert haben und daher erbt _OPPrinter_ vom _OhmSourceRewriter_.
