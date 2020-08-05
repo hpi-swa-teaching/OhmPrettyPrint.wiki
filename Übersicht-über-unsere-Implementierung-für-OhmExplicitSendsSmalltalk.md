@@ -39,13 +39,13 @@
 `MoreExecutableCode ` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `NestedExpression` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `ObjectArrayLiteral` | :heavy_check_mark: | :heavy_check_mark: | nein |
-`ObjectArrayLiteralElement_finalExpression` | :x: | :heavy_check_mark: | ja | Test inkonsistent, wieso ist der da?
+`ObjectArrayLiteralElement_finalExpression` | :x: | :heavy_check_mark: | ja |
 `ObjectArrayLiteralElement_normal` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `Operand` | :x: | :x: | ja | `oder` mit einelementigen Optionen
 `Pragma ` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `Pragmas` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `PragmaValues_keyword` | :heavy_check_mark: | :heavy_check_mark: | nein |
-`PragmaValues_unary` | :x: | :heavy_check_mark: | ja | wieder ein inkonsistenter Test
+`PragmaValues_unary` | :x: | :heavy_check_mark: | ja |
 `Reference ` | :x: | :x: | ja | einelementig
 `Statement` | :x: | :heavy_check_mark: | ja |
 `Statements` | :heavy_check_mark: | :heavy_check_mark: | nein |
