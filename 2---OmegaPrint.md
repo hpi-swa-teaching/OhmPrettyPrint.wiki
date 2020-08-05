@@ -21,12 +21,8 @@ OPPrinter >> NestedExpression: aNode with: aTerminal and: aStatement and: anothe
 ```
 _aTerminal_ und _anotherTerminal_ sollten hier also auch bereits die Klammern enthalten, während wir in _aStatement_ das Statement zwischen den Klammern übergeben bekommen. Da wir allerdings wissen, dass eine _NestedExpression_ Klammern hat, können wir diese auch explizit setzen. So geben wir jetzt also explizit an, dass es keine Leerzeichen geben soll. Dann werten wir das _Statement_ zwischen den Klammern rekursiv mittels _value:_ aus.
 
-### defaultExpression:
-Nicht für jede Regel in der Grammatik haben wir so eine zugehörige Methode implementiert. Damit diese dennoch ausgewertet werden können, gibt es allerdings die _defaultExpression:_. Von dieser gibt es verschiedene Versionen wie beispielsweise `OhmSourceRewriter >> defaultExpression:` oder `OhmConservativeSourceRewriter >> defaultExpression:`. Diese ist sehr nützlich, da man so nicht gezwungen ist jede Regel von Anfang an zu implementieren oder auch einfache Auswertungen übernimmt, die nicht speziell formatiert werden müssen.
-
-Dennoch kann es passieren, dass durch die am Ende aufgerufene Methode _withBlanksTrimmed_ gegebenenfalls bereits gesetzte Leerzeichen wieder entfernt werden und wenn dies nicht gerufen wird zu viele gesetzt werden.
-
-Wir haben immer wieder überlegt, uns selbst eine _defaultExpression:_ zu schreiben, sind aber bisher nicht dazu gekommen.
+### spezielle Regeln:
+Nicht für jede Regel in der Grammatik haben wir so eine zugehörige Methode implementiert. Damit diese dennoch ausgewertet werden können, gibt es allerdings die _defaultExpression:_. Von dieser gibt es verschiedene Versionen wie beispielsweise `OhmSourceRewriter >> defaultExpression:` oder `OhmConservativeSourceRewriter >> defaultExpression:`. Diese ist sehr nützlich, da man so nicht gezwungen ist jede Regel von Anfang an zu implementieren oder auch einfache Auswertungen übernimmt, die nicht speziell formatiert werden müssen. Wir haben uns mittlerweile eine eigene _defaultExpression_ geschrieben, mit der wir praktisch alle lexikalischen Regeln und die syntaktischen Regeln, deren Kinder durch Leerzeichen voneinander getrennt sein sollen, formatieren können.
 
 ### Der OhmSmalltalkSourceRewriter
 Vielleicht habt ihr ihn ja bereits gefunden: den _OhmSmalltalkSourceRewriter_. Er liegt im Paket _OhmSemantics_ und vom Namen her klingt das erstmal sehr hilfreich und vielversprechend. Dennoch haben wir dann im Laufe der Zeit festgestellt, dass wir alle Methoden, die dieser Rewriter hat, selbst anders implementiert haben und daher erbt _OPPrinter_ vom _OhmSourceRewriter_.
