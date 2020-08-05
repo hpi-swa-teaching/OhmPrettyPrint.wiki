@@ -21,16 +21,16 @@
 - `<Node>` wird dabei durch den Typ des entsprechenden Knoten ersetzt
 - Singular: mit `a` / `an` prefixen, z.B. `aMethodHeader`
 - Plural: den Prefix weglassen und kleinschreiben, z.B. `pragmas`
-- bei mehreren gleichartigen Knoten wird noch `other` vorangestellt, z.B. `otherPragmas` oder `anotherStatement`
-- bei Zeichen wie `#`, `(`, ... nehmen wir als Knotenbezeichnung `Literal` und demnach als Parametername `aLiteral` oder `literals`
+- bei mehreren gleichartigen Knoten wird noch `other` (Plural) oder `another` (Singular) vorangestellt, z.B. `otherPragmas` oder `anotherStatement`
+- bei Zeichen wie `#`, `(`, ... nehmen wir als Knotenbezeichnung `Terminal` und demnach als Parametername `aTerminal` oder `terminals`
 
 ## Allgemeine Conventions
 - zwischen allen Token (Zeichen, Identifiern, ...) genau ein Leerzeichen
 - Tabs zur Einrückung verwenden
-- Leerzeile oder Methodenkommentar nach dem Methodenheader
+- Leerzeile nach dem Methodenheader
 - der Name von allen Messages beginnt mit einem Kleinbuchstaben
 - Leerzeilen haben keine Whitespaces
-- kein Whitespace am Zeilen und Methodenende
+- kein Whitespace am Zeilen- oder Methodenende
 - alle Zeilen des Methodenbodies sind mindestens einen Tab eingerückt
 - Formatierung von OmegaPrint verwenden
 
