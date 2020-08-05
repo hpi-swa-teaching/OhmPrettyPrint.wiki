@@ -43,7 +43,7 @@ cst := matchResult cst.
 evaluator := OhmExplicitSendsSmalltalk synthesizedAttribute: OPPrinter new.
 evaluator value: cst
 ```
-Hier erstellen wir also einen neuen _evaluator_. Da `OPPrinter` vom `OhmSourceRewriter` erbt, wird `OhmSynthesizedAttribute >> value:` und von dort dann `OhmAttributes >> value:` ausgewertet. Diese Methoden sind interessant, da sie zeigen, wie der Baum mittels Metaprogramming traversiert wird. Es wird also geschaut, ob es eine Methode gibt, welche den gleichen Namen, wie die Regel hat und die richtige Anzahl an Parametern. Mit _Strg+P_ kann man sich jetzt das Ergebnis ausgeben lassen, was bei der Auswertung des Codes durch den _evaluator_ herauskommt.
+Hier erstellen wir also einen neuen _evaluator_. Der Aufruf von `value` in _OPPrinter_ ruft durch `super value:` die Methode `OhmSynthesizedAttribute >> value:` auf, welche wiederum `OhmAttributes >> value:` aufruft und sich das Ergebnis speichert (Memoization). Die Methoden `OhmAttributes >> value:` ist interessant, da sie zeigt, wie der Baum mittels Metaprogramming traversiert wird. Es wird also geschaut, ob es eine Methode gibt, welche den gleichen Namen, wie die Regel hat und die richtige Anzahl an Parametern. Mit _Strg+P_ kann man sich jetzt das Ergebnis ausgeben lassen, was bei der Auswertung des Codes durch den _evaluator_ herauskommt.
 
 Unsere ersten Eindrücke zu Ohm haben wir während unseres [Spikes](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Spike) und in den Notizen zu einem [Gespräch mit Patrick](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Patricks-Introduction) festgehalten.
 
