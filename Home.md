@@ -10,5 +10,5 @@ Hier findet ihr sowohl eine kleine Einführung zu unserem Projekt, als auch von 
 ### Unsere eigenen Mitschriften:
 - [Spike](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Spike)
 - [Patricks Einführung](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Patricks-Einf%C3%BChrung)
-- [Präsentation](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Pr%C3%A4sentation)
-- [Coding Conventions](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Conventions)
+- [Präsentation von 2020](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Pr%C3%A4sentation)
+- [Coding Conventions](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Konventionen)
