@@ -21,9 +21,9 @@
 `Expression_unaryCascade` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `FinalStatement` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `KeywordMessage` | :x: | :x: | nein | siehe Issue #143
-`KeywordMessageArgument` | :x | :x | ja | einelementig
+`KeywordMessageArgument` | :x: | :x: | ja | einelementig
 `KeywordMessageReceiver ` | :x: | :x: | ja | einelementig
-`KeywordMessageSegment` | :x | :heavy_check_mark: | ja |
+`KeywordMessageSegment` | :x: | :heavy_check_mark: | ja |
 `KeywordMessageSend ` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `KeywordMethodHeader` | :x: | :heavy_check_mark: | ja |
 `KeywordMethodHeaderSegment` | :x: | :heavy_check_mark: | ja |
@@ -32,28 +32,29 @@
 `LiteralArrayLiteral` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `LiteralArrayLiteralInLiteralArray` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `LocalVariableDeclarationList` | :x: | :heavy_check_mark: | ja |
-`MessageChain` | :x: | :x: | ja | `oder` mit einelementigen Optionen |
+`MessageChain` | :x: | :x: | ja | `oder` mit einelementigen Optionen
 `MethodDeclaration` | :heavy_check_mark: | :heavy_check_mark: | nein |
-`MethodHeader` | :x: | :x: | ja | `oder` mit einelementigen Optionen |
-`MethodReturnOperator` | :x: | :x: | ja | einelementig |
+`MethodHeader` | :x: | :x: | ja | `oder` mit einelementigen Optionen
+`MethodReturnOperator` | :x: | :x: | ja | einelementig
 `MoreExecutableCode ` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `NestedExpression` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `ObjectArrayLiteral` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `ObjectArrayLiteralElement_finalExpression` | :x: | :heavy_check_mark: | ja | Test inkonsistent, wieso ist der da?
 `ObjectArrayLiteralElement_normal` | :heavy_check_mark: | :heavy_check_mark: | nein |
-`Operand` |
-`Pragma ` |
-`Pragmas` |
-`PragmaValues` |
-`Reference ` |
-`Statement` |
-`Statements` |
-`UnaryMessage` |
+`Operand` | :x: | :x: | ja | `oder` mit einelementigen Optionen
+`Pragma ` | :heavy_check_mark: | :heavy_check_mark: | nein |
+`Pragmas` | :heavy_check_mark: | :heavy_check_mark: | nein |
+`PragmaValues_keyword` | :heavy_check_mark: | :heavy_check_mark: | nein |
+`PragmaValues_unary` | :x: | :heavy_check_mark: | ja | wieder ein inkonsistenter Test
+`Reference ` | :x: | :x: | ja | einelementig
+`Statement` | :x: | :heavy_check_mark: | ja |
+`Statements` | :heavy_check_mark: | :heavy_check_mark: | nein |
+`UnaryMessage` | :x: | :x: | ja | einelementig
 `UnaryMessageReceiver` | :x: | :x: | ja | `oder` mit einelementigen Optionen
-`UnaryMessageSelector` |
-`UnaryMessageSend_base` | :x: | :x: | ja | einelementig
+`UnaryMessageSelector` | :x: | :heavy_check_mark: | ja | Tests, weil das mal falsch geparsed wurde
+`UnaryMessageSend_base` | :x: | :heavy_check_mark: | ja |
 `UnaryMessageSend_message` | :x: | :heavy_check_mark: | ja |
-`UnaryMethodHeader` |
+`UnaryMethodHeader` | :x: | :x: | ja | Tests, weil das mal falsch geparsed wurde
 
 # Lexikalische Regeln
 **Regelname** | **Implementiert?** | **Tests?** | **Kommentar**
