@@ -1,4 +1,4 @@
-### TpL: Trennung der Kinder durch Leerzeichen
+##### TpL: Trennung der Kinder durch Leerzeichen
 
 # Syntaktische Regeln
 
