@@ -35,5 +35,5 @@ Für weitere Informationen und Beispiele ist [dieser Blogpost](https://chris.bea
 
 ## Body von Issues
 - `user story`: Inhalt der entsprechenden Karte aus dem User-Story-Board
-- `bug`: kurze Beschreibung des Bugs
+- `bug`: kurze Beschreibung was der Fehler ist UND wie man ihn reproduzieren kann
 - `refactoring`: kurze Beschreibung, welcher Code überarbeitet werden soll und warum dies erforderlich ist
