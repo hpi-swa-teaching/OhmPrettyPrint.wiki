@@ -17,7 +17,7 @@
 `ByteArrayLiteral` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `CascadedMessages` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `ExecutableCode` | :heavy_check_mark: | :heavy_check_mark: | nein |
-`Expression_base` | :x: | :x: | ja | Test fehlt
+`Expression_base` | :x: | :x: | ja | siehe Issue #144
 `Expression_binaryCascade` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `Expression_operandCascade` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `Expression_unaryCascade` | :heavy_check_mark: | :heavy_check_mark: | nein |
