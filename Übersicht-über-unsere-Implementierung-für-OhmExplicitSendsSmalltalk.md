@@ -1,8 +1,8 @@
-##### TpL: Trennung der Kinder per Leerzeichen
+##### TdL: Trennung der Kinder per Leerzeichen
 
 # Syntaktische Regeln
 
-**Regelname** | **Implementiert?** | **Tests?** | **TpL** | **Besonderheiten**
+**Regelname** | **Implementiert?** | **Tests?** | **TdL** | **Besonderheiten**
 :-------------|:------------------:|:----------:|:-------:|:------------------
 `ArrayLiteral` | :x: | :x: | ja | `oder` mit einelementigen Optionen
 `AssignmentOperation` | :x: | :heavy_check_mark: | ja |
