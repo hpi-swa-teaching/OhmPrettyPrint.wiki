@@ -22,10 +22,10 @@ OPPrinter >> NestedExpression: aNode with: aTerminal and: aStatement and: anothe
 _aTerminal_ und _anotherTerminal_ sollten hier also auch bereits die Klammern enthalten, während wir in _aStatement_ das Statement zwischen den Klammern übergeben bekommen. Da wir allerdings wissen, dass eine _NestedExpression_ Klammern hat, können wir diese auch explizit setzen. So geben wir jetzt also explizit an, dass es keine Leerzeichen geben soll. Dann werten wir das _Statement_ zwischen den Klammern rekursiv mittels _value:_ aus.
 
 ### spezielle Regeln:
-Wenn in der Methode `OhmAttributes >> value:` keine Methode mit passender Signatur gefunden wird, wird eine von 3 speziellen Regeln aufgerufen. Dies passiert in der Methode `OhmAttributes >> tryToUseSpecialAttributesFor:asMessage:on:`.
+Wenn in der Methode `OhmAttributes >> value:` keine Methode mit passender Signatur gefunden wird, wird eine von 3 speziellen Regeln aufgerufen. Dies passiert in der Methode `OhmAttributes >> tryToUseSpecialAttributesFor:asMessage:on:`. Die entsprechenden Methoden werden in den folgenden drei Abschnitten erklärt und auch in dieser Reihenfolge überprüft. Falls keine dieser Methoden gültig ist, wird ein Fehler geworfen.
 
 #### terminalExpression
-_terminalExpression_ sind Knoten, die genau ein Zeichen enthalten. Hier nutzen wir wieder die Implementierung von _OhmSourceRewriter_, die einfach dieses Zeichen zurueckgibt. Die entsprechenden Methoden werden in den folgenden drei Abschnitten erklärt und auch in dieser Reihenfolge überprüft. Falls keine dieser Methoden gültig ist, wird ein Fehler geworfen.
+_terminalExpression_ sind Knoten, die genau ein Zeichen enthalten. Hier nutzen wir wieder die Implementierung von _OhmSourceRewriter_, die einfach dieses Zeichen zurueckgibt.
 
 #### listExpression
 _listExpression_ sind Knoten im CST mit denen Wiederholungen (`*` und `+`) abgebildet werden können. Sie enthalten immer eine Liste von gleichartigen Knoten. Wir nutzen die _listExpression_ von _OhmSourceRewriter_, welche alle Listen abdeckt, deren Kinder direkt aneinander gehängt werden (Elternknoten ist lexikalischer Knoten) oder durch Leerzeichen abgetrennt werden (Elternknoten ist syntaktischer Knoten).
