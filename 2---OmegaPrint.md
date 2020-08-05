@@ -31,7 +31,7 @@ Wir haben immer wieder überlegt, uns selbst eine _defaultExpression:_ zu schrei
 ### Der OhmSmalltalkSourceRewriter
 Vielleicht habt ihr ihn ja bereits gefunden: den _OhmSmalltalkSourceRewriter_. Er liegt im Paket _OhmSemantics_ und vom Namen her klingt das erstmal sehr hilfreich und vielversprechend. Dennoch haben wir dann im Laufe der Zeit festgestellt, dass wir alle Methoden, die dieser Rewriter hat, selbst anders implementiert haben und daher erbt _OPPrinter_ vom _OhmSourceRewriter_.
 
-Um Leerzeichen und Kommentare haben wir zwischenzeitlich auch überlegt, ob da die _defaultExpression:_ des _OhmConservativeSourceRewriter_ s weniger viel kaputt macht, aber das hatte nicht geholfen.
+Um gegebenenfalls Leerzeilen und Kommentare aus dem Quellcode zu übernehmen, haben wir zwischenzeitlich auch überlegt, ob die _defaultExpression:_ des _OhmConservativeSourceRewriter_ s weniger viel kaputt macht, aber das hatte nicht geholfen.
 
 ### Kommentare und Leerzeichen
 Wie bereits kurz erwähnt, tauchen keine Leerzeichen und Kommentare im _CST_ auf. Wenn man allerdings eine Methode nur formatieren möchte, ohne sie zu sehr zu verändern, ist das offensichtlich ein Problem. Es gibt zu jedem Knoten das Intervall und man hat weiterhin Zugriff auf den Eingangsstream, sodass man theoretisch bereits darüber Kommentare zurückrechnen könnte. Dies ist jedoch nicht so einfach wie gedacht. Eine [Diskussion](https://github.com/hpi-swa/Ohm-S/issues/47) zu der Entwicklung findet ihr in den Issues von Ohm/S.
