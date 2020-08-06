@@ -22,7 +22,7 @@
 `Expression_operandCascade` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `Expression_unaryCascade` | :heavy_check_mark: | :heavy_check_mark: | nein |
 `FinalStatement` | :heavy_check_mark: | :heavy_check_mark: | nein |
-`KeywordMessage` | :x: | :x: | nein | siehe Issue #143
+`KeywordMessage` | :heavy_check_mark:  | :heavy_check_mark: | nein |
 `KeywordMessageArgument` | :x: | :x: | ja | einelementig
 `KeywordMessageReceiver ` | :x: | :x: | ja | einelementig
 `KeywordMessageSegment` | :x: | :heavy_check_mark: | ja |
