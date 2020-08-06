@@ -44,3 +44,7 @@ Wie bereits kurz erwähnt, tauchen keine Leerzeichen und Kommentare im _CST_ auf
 Mit der Methode `OhmNode >> skippedSpacesNodes` kann man sich _OhmNodes_ zurückgeben lassen, welche dann wieder mit _value:_ traversiert werden können. Diese _OhmNodes_ enhalten somit alle spaces und comments, welche vor diesem Knoten liegen, auf welchem wir die Methode aufrufen.
 
 Um dies bei jedem Knoten machen zu können, haben wir eine eigene _value:_-Methode implementiert.
+
+Weitere Dinge die dokumentiert werden sollten:
+- Leerzeilen nach Methodenheader
+- verschiedene Klassen und verantwortlichkeiten
