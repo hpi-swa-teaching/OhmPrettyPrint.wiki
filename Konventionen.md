@@ -1,9 +1,13 @@
 # Smalltalk
 ## Testing
-- Testklassen werden nach dem Knoten benannt, den sie testen (z.B. `TestFinalStatement` oder `TestExecutableCode`), Ausnahmen sind möglich (z.B. `TestUI`)
-- Testklassen erben von `OPTestEvaluator`
+Für alle Tests, die die Formatierung von OmegaPrint testen (Ausnahme ist z.B. `TestUI`), ist folgendes zu beachten:
+- die Testklassen liegen im Paket `OmegaPrint-Tests`
+- Testklassen werden nach dem Knoten benannt, den sie testen (z.B. `TestFinalStatement` oder `TestExecutableCode`), Ausnahmen für gewisse Funktionalität (z.B. `TestComment` für Kommentare) sollten eigentlich vermieden werden und die Tests in die Klassen ihrer Knoten gepackt werden
+- Testklassen, die Formatierung testen, erben von `OPTestEvaluator`
 - in `startSymbol` steht der Knoten von dem aus die Tests dieser Klasse starten (Klassenname)
 - Methodenkategorien richten sich nach den Unterregeln der Knoten (z.B. in der Klasse `Expression`, dort die Kategorien `base`, `operandCascade`, ...)
+- `startSymbol` ist in der Kategorie `constants`
+- die Standard-Methodenkategorie ist `base`, für Spezialfälle (z.B. Regression-Tests) kann man auch die Kategorie `special cases` nutzen
 - der Methodenname beschreibt was wir testen wollen
 - der Methodenname ergibt sich durch die Namen der Kinderknoten des aktuell betrachteten Knoten (z.B. Kinder von `BinaryMessage` sind -Selector und -Argument daher heißt der Test `testWithSelectorWithArgument`)
 - nur um einen Tab einrücken, auch wenn die Rückgabe an eine lokal zugewiesene Variable geht
