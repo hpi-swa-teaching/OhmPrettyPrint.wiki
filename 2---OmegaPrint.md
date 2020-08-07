@@ -21,7 +21,7 @@ OPPrinter >> NestedExpression: aNode with: aTerminal and: aStatement and: anothe
 ```
 _aTerminal_ und _anotherTerminal_ sollten hier also auch bereits die Klammern enthalten, während wir in _aStatement_ das Statement zwischen den Klammern übergeben bekommen. Da wir allerdings wissen, dass eine _NestedExpression_ Klammern hat, können wir diese auch explizit setzen. So geben wir jetzt also explizit an, dass es keine Leerzeichen geben soll. Dann werten wir das _Statement_ zwischen den Klammern rekursiv mittels _value:_ aus.
 
-### spezielle Regeln:
+### Spezielle Regeln:
 Wenn in der Methode `OhmAttributes >> value:` keine Methode mit passender Signatur gefunden wird, wird eine von 3 speziellen Regeln aufgerufen. Dies passiert in der Methode `OhmAttributes >> tryToUseSpecialAttributesFor:asMessage:on:`. Die entsprechenden Methoden werden in den folgenden drei Abschnitten erklärt und auch in dieser Reihenfolge überprüft. Falls keine dieser Methoden gültig ist, wird ein Fehler geworfen.
 
 #### terminalExpression
