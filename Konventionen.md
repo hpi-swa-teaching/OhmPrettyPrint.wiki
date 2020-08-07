@@ -19,6 +19,7 @@ Für alle Tests, die die Formatierung von OmegaPrint testen (Ausnahme ist z.B. `
     - Leerzeichen nutzen wir nur, wenn sie wirklich erforderlich sind (z.B. `'statement1.^statement2'`)
     - die genutzten Identifier sollten die entsprechenden Knoten widerspiegeln (z.B. `'identifier:pragmaLiteral'`)
     - so wenig Abhängigkeiten von anderen Knoten wie möglich: wenn man z.B. ein Statement Knoten braucht, setzt man einen Punkt, um nicht in FinalStatement geparst zu werden
+- im erwarteten Ergebnis immer Helfer-Methoden wie `self lf` oder `self lfTab` nutzen, um Code zu sparen und konsistent zu sein
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
