@@ -18,7 +18,7 @@ Für alle Tests, die die Formatierung von OmegaPrint testen (Ausnahme ist z.B. `
 - der zu formatierende String (und vor allem der daraus resultierende CST) sollte möglichst simpel sein:
     - Leerzeichen nutzen wir nur, wenn sie wirklich erforderlich sind (z.B. `'statement1.^statement2'`)
     - die genutzten Identifier sollten die entsprechenden Knoten widerspiegeln (z.B. `'identifier:pragmaLiteral'`)
-- so wenig Abhängigkeiten von anderen Knoten wie möglich: 
+    - so wenig Abhängigkeiten von anderen Knoten wie möglich: wenn man z.B. ein Statement Knoten braucht, setzt man einen Punkt, um nicht in FinalStatement geparst zu werden
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
