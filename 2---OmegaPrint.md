@@ -49,5 +49,4 @@ Mit der Methode `OhmNode >> skippedSpacesNodes` kann man sich _OhmNodes_ zurück
 Um dies bei jedem Knoten machen zu können, haben wir eine eigene _value:_-Methode implementiert.
 
 Weitere Dinge, die dokumentiert werden sollten:
-- Leerzeilen nach Methodenheader
 - verschiedene Klassen und Verantwortlichkeiten
