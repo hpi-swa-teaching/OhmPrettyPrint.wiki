@@ -1,5 +1,8 @@
 Hier wollen wir die Frage klären, wie wir [Ohm/S](https://github.com/hpi-swa/Ohm-S) für OmegaPrint nutzen.
 
+### Einbettung in den Browser
+Mittels des OPUserInterface fügen wir über die `contentsSymbolQuints` einen Button in den Browser hinzu. Dafür gibt es extension methods im CodeHolder. Zum Beispiel die Methode `CodeHolder >> sourceStringPrettifiedAndDiffed`, indem OPPrinter als möglicher PrettyPrinter hinzugefügt wird. 
+
 ### Interface für den Browser
 Wie man mit [Ohm/S](https://github.com/hpi-swa/Ohm-S) eine Methode parsed, habt ihr bereits in [1 Ohm S](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/1---Ohm-S) gesehen. Die Klasse _OPPrinter_ bietet dem Browser das Interface `OPPrinter >> format:in:notifying:`. Dort bekommen wir den String und in `OPPrinter >> evaluate:startingFrom:` findet ihr die bereits bekannten Methodenaufrufe des Parsings. Nachdem wir das _MatchResult_ haben, rufen wir auf dem _evaluator_ `value:` auf.
 
