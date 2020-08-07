@@ -15,14 +15,10 @@ Für alle Tests, die die Formatierung von OmegaPrint testen (Ausnahme ist z.B. `
     - da die Knotennamen aber sehr lang sind, reduzieren wir sie auf den wichtigen Part (z.B. `bindableIdentifier` zu `identifier`)
     - alle Kindknoten werden durch `with` oder `without` geprefixt, je nachdem, ob sie in dem Eingabestring des Tests enthalten sind oder nicht
     - bei Kindknoten die mehrfach vorkommen können (`+`, `*`) benutzt man als Prefix `withMultiple` (und schreibt die Knotenart im Plural) oder `withSingle`
-- nur um einen Tab einrücken, auch wenn die Rückgabe an eine lokal zugewiesene Variable geht
-```
-    result := OPPrinter
-        evaluate: '@ 2'
-        startingFrom: #BinaryMessage
-```
-- wenn mehrere Dinge drin sind dann ist der Name: `withMultiple...`
-- in unseren TestCases setzten wir keine Leerzeichen wenn möglich und setzten Punkte am Ende der Statements
+- der zu formatierende String (und vor allem der daraus resultierende CST) sollte möglichst simpel sein:
+    - Leerzeichen nutzen wir nur, wenn sie wirklich erforderlich sind (z.B. `'statement1.^statement2'`)
+    - die genutzten Identifier sollten die entsprechenden Knoten widerspiegeln (z.B. `'identifier:pragmaLiteral'`)
+- so wenig Abhängigkeiten von anderen Knoten wie möglich: 
 
 ## Methoden für Ohm-Knoten
 - Aufbau: `<Knoten>: aNode with: <Node> and: <Node>`
