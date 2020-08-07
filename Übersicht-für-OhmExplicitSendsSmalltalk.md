@@ -1,5 +1,7 @@
 ##### TdL: Trennung der Kinder durch Leerzeichen
 
+# Übersicht über unsere Implementierung für OhmExplicitSendsSmalltalk
+
 # Syntaktische Regeln
 
 **Regelname** | **Implementiert?** | **Tests?** | **TdL** | **Besonderheiten**
