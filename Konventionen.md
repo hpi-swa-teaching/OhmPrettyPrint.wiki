@@ -4,19 +4,23 @@ Für alle Tests, die die Formatierung von OmegaPrint testen (Ausnahme ist z.B. `
 - die Testklassen liegen im Paket `OmegaPrint-Tests`
 - Testklassen werden nach dem Knoten benannt, den sie testen (z.B. `TestFinalStatement` oder `TestExecutableCode`), Ausnahmen für gewisse Funktionalität (z.B. `TestComment` für Kommentare) sollten eigentlich vermieden werden und die Tests in die Klassen ihrer Knoten gepackt werden
 - Testklassen erben von `OPTestEvaluator`
-- `startSymbol` gibt den Knoten zurück von dem aus die Tests dieser Klasse starten (Klassenname)
-- Methodenkategorien richten sich nach den Unterregeln der Knoten (z.B. in der Klasse `Expression`, dort die Kategorien `base`, `operandCascade`, ...)
-- `startSymbol` ist in der Kategorie `constants`
-- die Standard-Methodenkategorie ist `base`, für Spezialfälle (z.B. Regression-Tests) kann man auch die Kategorie `special cases` nutzen
-- der Methodenname beschreibt was wir testen wollen
-- der Methodenname ergibt sich durch die Namen der Kinderknoten des aktuell betrachteten Knoten (z.B. Kinder von `BinaryMessage` sind -Selector und -Argument daher heißt der Test `testWithSelectorWithArgument`)
+- `startSymbol` gibt den Knoten zurück bei dem das Parsing in den Tests starten soll (Klassenname)
+- Methodenkategorien richten sich nach den Unterregeln der Knoten:
+    - `startSymbol` ist in der Kategorie `constants`
+    - die Standard-Methodenkategorie ist `base`
+    - für Spezialfälle (z.B. gefixte Bugs) kann man auch die Kategorie `special cases` nutzen
+    - falls der Knoten case labels hat, richten sich die Kategorien danach (z.B. in der Klasse `Expression`, dort die Kategorien `base`, `operandCascade`, ...)
+- der Methodenname ergibt sich durch die Namen der Kinderknoten des aktuell betrachteten Knoten:
+    - alle Namen fangen mit `test` an
+    - da die Knotennamen aber sehr lang sind, reduzieren wir sie auf den wichtigen Part (z.B. `bindableIdentifier` zu `identifier`)
+    - alle Knoten werden durch `with` oder `without` geprefixt, je nachdem, ob sie in dem Eingabestring des Tests enthalten sind oder nicht
+    - bei Knoten die mehrfach vorkommen können (`+`, `*`) benutzt man als Prefix `withMultiple` (und schreibt die Knotenart im Plural) oder `withSingle`
 - nur um einen Tab einrücken, auch wenn die Rückgabe an eine lokal zugewiesene Variable geht
 ```
     result := OPPrinter
         evaluate: '@ 2'
         startingFrom: #BinaryMessage
 ```
-- wir nutzen "with" für Kindknoten, die wir testen und "without" für alle Kindknoten, die optional sind und im Tests nicht abgedeckt werden
 - wenn mehrere Dinge drin sind dann ist der Name: `withMultiple...`
 - in unseren TestCases setzten wir keine Leerzeichen wenn möglich und setzten Punkte am Ende der Statements
 
