@@ -13,3 +13,5 @@ Allerdings kommt es so auch zustande, dass wir keine komplette Methode auf ihre 
 Die Klassen _TestUI_ und _TestComments_ sind dabei etwas besonders. _TestUI_ testet die Funktion des Buttons und des Code Highlightings. _TestComments_ fasst verschiedene Test bezüglich Kommentaren zusammen, welche von unterschiedlichen Knoten starten. Diese Tests sind in keinem Fall vollständig. Die Wünsche unseres Kunden haben wir als Issues festgehalten.
 
 Wir haben außer unseren Richtlinien für Tests auch noch einige [Coding Standards und Github Regeln](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/Konventionen) festgelegt. 
+
+## [Übersicht über die implementierten Regeln von OhmExplicitSendsSmalltalk](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/%C3%9Cbersicht-f%C3%BCr-OhmExplicitSendsSmalltalk)
