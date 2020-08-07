@@ -13,8 +13,8 @@ Für alle Tests, die die Formatierung von OmegaPrint testen (Ausnahme ist z.B. `
 - der Methodenname ergibt sich durch die Namen der Kinderknoten des aktuell betrachteten Knoten:
     - alle Namen fangen mit `test` an
     - da die Knotennamen aber sehr lang sind, reduzieren wir sie auf den wichtigen Part (z.B. `bindableIdentifier` zu `identifier`)
-    - alle Knoten werden durch `with` oder `without` geprefixt, je nachdem, ob sie in dem Eingabestring des Tests enthalten sind oder nicht
-    - bei Knoten die mehrfach vorkommen können (`+`, `*`) benutzt man als Prefix `withMultiple` (und schreibt die Knotenart im Plural) oder `withSingle`
+    - alle Kindknoten werden durch `with` oder `without` geprefixt, je nachdem, ob sie in dem Eingabestring des Tests enthalten sind oder nicht
+    - bei Kindknoten die mehrfach vorkommen können (`+`, `*`) benutzt man als Prefix `withMultiple` (und schreibt die Knotenart im Plural) oder `withSingle`
 - nur um einen Tab einrücken, auch wenn die Rückgabe an eine lokal zugewiesene Variable geht
 ```
     result := OPPrinter
