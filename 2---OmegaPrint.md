@@ -4,12 +4,12 @@ Hier wollen wir die Frage klären, wie wir [Ohm/S](https://github.com/hpi-swa/Oh
 Mittels des OPUserInterface fügen wir über die `contentsSymbolQuints` einen Button in den Browser hinzu. Dafür gibt es Extension-Methods im CodeHolder. Zum Beispiel die Methode `CodeHolder >> sourceStringPrettifiedAndDiffed`, indem OPPrinter als möglicher PrettyPrinter hinzugefügt wird. Auch im `MessageSet` sind einige Extension-Methods, welche unter anderem dafür sorgen, dass dort auch der Code, wenn man nach Methoden im Image sucht, auch gehighlightet wird.
 
 ### Interface für den Browser
-Wie man mit [Ohm/S](https://github.com/hpi-swa/Ohm-S) eine Methode parsed, habt ihr bereits in [1 Ohm S](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/1---Ohm-S) gesehen. Die Klasse _OPPrinter_ bietet dem Browser das Interface `OPPrinter >> format:in:notifying:`. Dort bekommen wir den String und in `OPPrinter >> evaluate:startingFrom:` findet ihr die bereits bekannten Methodenaufrufe des Parsings. Nachdem wir das _MatchResult_ haben, rufen wir auf dem _evaluator_ `value:` auf.
+Wie man mit [Ohm/S](https://github.com/hpi-swa/Ohm-S) eine Methode parsed, habt ihr bereits in [1 Ohm S](https://github.com/hpi-swa-teaching/OhmPrettyPrint/wiki/1---Ohm-S) gesehen. Die Klasse _OPPrinter_ bietet dem Browser das Interface `OPPrinter >> format:in:notifying:`. Dort bekommen wir den String und in `OPPrinter >> evaluate:startingFrom:` findet ihr die bereits bekannten Methodenaufrufe des Parsings. Nachdem wir das _MatchResult_ haben, rufen wir auf dem _evaluator_ `value:` auf. Dort wertet dann ein _OPSourceRewriter_ den übergebenen CST aus. Dieser SourceRewriter benötigt dazu einen _OPCommentExtractor_. Der SourceRewriter die Klasse, welche mittels Ohm diesen Baum traversiert. So bietet der _OPPrinter_ das Interface und der _OPSourceRewriter_ kann CSTs mithilfe des _OPCommentExtractor_s auswerten.
 
 ### Visitor
 In Ohm ist ein impliziter Visitor implementiert. Dieser ist nicht so leicht zu finden, wird aber durch die Methode `value:` aufgerufen. Wenn ihr dabei euch die Methode `OhmAttributes >> value:` anschaut, seht ihr, dass unter anderem geschaut wird, ob es in der gerade genutzen Evaluatorklasse eine Methode gibt, deren Name genau zu dem der Regel passt.
 
-Daher kommt es, dass in der _OPPrinter_-Klasse so viele großgeschriebene Methoden ohne Sender sind. Diese Methoden müssen also genau den Methodennamen haben, wie ihre zugehörige Regel. Weiterhin müssen sie passend viele Argumente nehmen. Mittels `perform:withArguments:` wird die entsprechende Regel (wenn vorhanden) aufgerufen.
+Daher kommt es, dass in der _OPSourceRewriter_-Klasse so viele großgeschriebene Methoden ohne Sender sind. Diese Methoden müssen also genau den Methodennamen haben, wie ihre zugehörige Regel. Weiterhin müssen sie passend viele Argumente nehmen. Mittels `perform:withArguments:` wird die entsprechende Regel (wenn vorhanden) aufgerufen.
 
 Um das genauer zu verstehen, schauen wir uns die Regel _NestedExpression_ an.
 ```smalltalk
@@ -47,6 +47,3 @@ Wie bereits kurz erwähnt, tauchen keine Leerzeichen und Kommentare im _CST_ auf
 Mit der Methode `OhmNode >> skippedSpacesNodes` kann man sich _OhmNodes_ zurückgeben lassen, welche dann wieder mit _value:_ traversiert werden können. Diese _OhmNodes_ enhalten somit alle spaces und comments, welche vor diesem Knoten liegen, auf welchem wir die Methode aufrufen.
 
 Um dies bei jedem Knoten machen zu können, haben wir eine eigene _value:_-Methode implementiert.
-
-Weitere Dinge, die dokumentiert werden sollten:
-- verschiedene Klassen und Verantwortlichkeiten
