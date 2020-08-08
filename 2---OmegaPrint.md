@@ -1,5 +1,7 @@
 Hier wollen wir die Frage klären, wie wir [Ohm/S](https://github.com/hpi-swa/Ohm-S) für OmegaPrint nutzen.
 
+2020 bauen wir auf [diesem Ohm/S Fork](https://github.com/felixauringer/Ohm-S/tree/swt-submission) auf.
+
 ### Einbettung in den Browser
 Mittels des OPUserInterface fügen wir über die `contentsSymbolQuints` einen Button in den Browser hinzu. Dafür gibt es Extension-Methods im CodeHolder. Zum Beispiel die Methode `CodeHolder >> sourceStringPrettifiedAndDiffed`, indem OPPrinter als möglicher PrettyPrinter hinzugefügt wird. Auch im `MessageSet` sind einige Extension-Methods, welche unter anderem dafür sorgen, dass dort auch der Code, wenn man nach Methoden im Image sucht, auch gehighlightet wird.
 
